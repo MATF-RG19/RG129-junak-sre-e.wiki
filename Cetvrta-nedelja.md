@@ -1,6 +1,6 @@
 ## Uradjeno je:
 
-      Namesten je pucanj pocetnih neprijatelja. Pucaju pravolinijski od sebe a najvise dva mogu istovremeno da pucaju. Koji od 10 pocetnih neprijatelja ce moci pre da puca odredjuje se rand funkcijom. Neprijatelj ne puca odmah vec prvo promeni boju na kraci period kako bi upozorio igraca da ce pucati. 
+Namesten je pucanj pocetnih neprijatelja. Pucaju pravolinijski od sebe a najvise dva mogu istovremeno da pucaju. Koji od 10 pocetnih neprijatelja ce moci pre da puca odredjuje se rand funkcijom. Neprijatelj ne puca odmah vec prvo promeni boju na kraci period kako bi upozorio igraca da ce pucati. 
   Igrac moze da puca u svakom pravcu u zavisnosti od toga u kom se pravcu kretao. Ako je isao desno pucace na desno. Takodje je oblik igraca malo izmenjen kako bi se znalo na koju je stranu okrenut za pucanj u kom trenutku.
   Oblikovani su neprijatelji druge zone cije pozicije mogu biti izmenjene u buducnosti.
   Dodate su manje izmene u vidu boje i otklonjeni su bagovi iz nekih drugih funkcija.
